@@ -1,0 +1,1 @@
+https://codefresh.io/blog/guide-automate-tests-docker-microservice-driven-applications
